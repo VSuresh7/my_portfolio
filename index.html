@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>V Suresh | Data & Insights</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: radial-gradient(circle at top, #eef2ff, #f8fafc 60%);
+  color: #1f2937;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* ================= HERO ================= */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 120px 20px;
+  background: linear-gradient(270deg, #4f46e5, #22d3ee, #6366f1);
+  background-size: 600% 600%;
+  animation: gradientFlow 12s ease infinite;
+  color: white;
+}
+
+@keyframes gradientFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.hero h1 {
+  font-size: 46px;
+  max-width: 900px;
+  font-weight: 700;
+}
+
+.subtitle {
+  margin-top: 18px;
+  font-size: 18px;
+  color: #e0f2fe;
+}
+
+.cta {
+  margin-top: 40px;
+}
+
+.btn {
+  padding: 14px 34px;
+  margin: 0 10px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.4s;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.primary {
+  background: white;
+  color: #1e293b;
+}
+
+.secondary {
+  border: 2px solid white;
+  color: white;
+}
+
+.btn:hover {
+  transform: translateY(-6px) scale(1.03);
+}
+
+/* ================= SECTIONS ================= */
+section {
+  max-width: 1100px;
+  margin: 100px auto;
+  padding: 0 20px;
+}
+
+section h2 {
+  font-size: 34px;
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+section h2::after {
+  content: "";
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, #4f46e5, #22d3ee);
+  display: block;
+  margin: 16px auto 0;
+  border-radius: 10px;
+}
+
+/* ================= EXPLORE ================= */
+.explore-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 32px;
+}
+
+.explore-card {
+  background: rgba(255,255,255,0.9);
+  padding: 36px;
+  border-radius: 24px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+  transition: 0.4s;
+}
+
+.explore-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 30px 60px rgba(79,70,229,0.18);
+}
+
+/* ================= PROJECTS ================= */
+.project-card {
+  background: linear-gradient(135deg, #eef2ff, #ecfeff);
+  padding: 36px;
+  border-radius: 26px;
+  margin-bottom: 36px;
+  box-shadow: 0 22px 50px rgba(0,0,0,0.08);
+  transition: 0.4s;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+}
+
+.tag {
+  display: inline-block;
+  margin-top: 16px;
+  margin-right: 10px;
+  background: linear-gradient(135deg, #4f46e5, #22d3ee);
+  color: white;
+  padding: 7px 16px;
+  border-radius: 999px;
+  font-size: 12px;
+}
+
+/* ================= THINKING ================= */
+.why ul {
+  max-width: 650px;
+  margin: auto;
+  list-style: none;
+}
+
+.why li {
+  margin-bottom: 18px;
+  font-size: 17px;
+}
+
+/* ================= PROCESS ================= */
+.process {
+  background: linear-gradient(135deg, #eef2ff, #ecfeff);
+  padding: 90px 20px;
+  border-radius: 28px;
+}
+
+.steps {
+  max-width: 760px;
+  margin: auto;
+}
+
+.step {
+  background: white;
+  padding: 22px 26px;
+  margin-bottom: 18px;
+  border-radius: 20px;
+  font-weight: 600;
+  box-shadow: 0 16px 35px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.step:hover {
+  transform: translateX(10px);
+}
+
+/* ================= FOOTER ================= */
+.footer {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #c7d2fe;
+  text-align: center;
+  padding: 90px 20px;
+  margin-top: 120px;
+}
+
+.footer a {
+  margin: 0 14px;
+  color: #38bdf8;
+  text-decoration: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 32px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+  <h1>Exploring data to uncover patterns, meaning, and insights</h1>
+  <p class="subtitle">
+    Curious about data • Driven by patterns • Focused on insights<br>
+    Turning questions into understanding
+  </p>
+
+  <div class="cta">
+    <a href="#work" class="btn primary">See My Work</a>
+    <a class="btn secondary" onclick="handleEmail()">Connect</a>
+  </div>
+</header>
+
+<section class="explore">
+  <h2>What I Enjoy Exploring</h2>
+  <div class="explore-grid">
+    <div class="explore-card"><h3>🔍 Data Exploration</h3><p>Finding patterns and anomalies in data.</p></div>
+    <div class="explore-card"><h3>📊 Data Analysis</h3><p>Cleaning and preparing raw datasets.</p></div>
+    <div class="explore-card"><h3>📈 Dashboards</h3><p>Clear KPI dashboards and insights.</p></div>
+    <div class="explore-card"><h3>⚙️ Analytical Thinking</h3><p>Breaking problems into data-backed answers.</p></div>
+    <div class="explore-card"><h3>🗄️ SQL Analytics</h3><p>Efficient queries for insights.</p></div>
+    <div class="explore-card"><h3>🤖 Python Solutions</h3><p>EDA, automation, and workflows.</p></div>
+  </div>
+</section>
+
+<section id="work">
+  <h2>Things I’ve Explored</h2>
+
+  <div class="project-card">
+    <h3>Water Usage Patterns</h3>
+    <p>Improved planning accuracy by <strong>18–22%</strong> using historical trend analysis.</p>
+    <span class="tag">Time Series</span>
+    <span class="tag">Patterns</span>
+  </div>
+
+  <div class="project-card">
+    <h3>Retail Sales Behavior</h3>
+    <p>Analyzed <strong>100,000+</strong> records to uncover seasonal demand insights.</p>
+    <span class="tag">EDA</span>
+    <span class="tag">Insights</span>
+  </div>
+</section>
+
+<section class="why">
+  <h2>How I Think About Data</h2>
+  <ul>
+    <li>✔ Start with meaningful questions</li>
+    <li>✔ Let data guide decisions</li>
+    <li>✔ Prioritize clarity and insight</li>
+    <li>✔ Stay curious about patterns</li>
+  </ul>
+</section>
+
+<section class="process">
+  <h2>My Approach</h2>
+  <div class="steps">
+    <div class="step">1️⃣ Understand the problem</div>
+    <div class="step">2️⃣ Explore & clean data</div>
+    <div class="step">3️⃣ Discover insights</div>
+    <div class="step">4️⃣ Communicate clearly</div>
+    <div class="step">5️⃣ Refine until clarity</div>
+  </div>
+</section>
+
+<footer class="footer">
+  <h2>Let’s Talk Data</h2>
+  <p>Interested in data, patterns, or insights? Reach out anytime.</p>
+  <div>
+    <a onclick="handleEmail()">Email</a>
+    <a href="https://www.linkedin.com/in/v-suresh-8a621a282/" target="_blank">LinkedIn</a>
+    <a href="https://github.com/VSuresh7" target="_blank">GitHub</a>
+  </div>
+  <p style="margin-top:20px;font-size:14px;">© 2026 V Suresh</p>
+</footer>
+
+<script>
+function handleEmail() {
+  const email = "vadtyasuresh197@gmail.com";
+
+  // Copy email to clipboard
+  if (navigator.clipboard) {
+    navigator.clipboard.writeText(email);
+  }
+
+  // Redirect to Gmail compose
+  window.open(
+    "https://mail.google.com/mail/?view=cm&fs=1&to=" + email,
+    "_blank"
+  );
+}
+</script>
+
+</body>
+</html>
